@@ -1,0 +1,99 @@
+html {
+    font-family: "roboto", sans-serif;
+    min-height: 100vh;
+}
+
+body {
+    background: url(src/bg-repeat.jpg);
+    background-size: contain;
+    
+}
+
+
+.container-flex {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+form {
+    margin: 84px;
+    background-color: white;
+    width: 440px;
+    height: 538px;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    padding-bottom: 25px;
+    
+}
+
+h1 {
+    color: white;
+    font-size: 29px;
+    font-weight: 900;
+    line-height: 100%;
+    padding-left: 130px;
+    
+}
+
+p {
+    color: white;
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 100%;
+    padding-left: 130px;
+}
+
+.campo-obrigatorio {
+    color: black;
+}
+
+input {
+    width: 412px;
+    height: 37px;
+    padding: 5px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.mensagem {
+    height: 200px;
+}
+
+.mensagem::placeholder {
+    transform: translateY(-70px)
+}
+
+.enviar {
+border: none;
+background-color: #3CCC87;
+color: white;
+width: 412px;
+height: 45px;
+}
+
+.erroCampo {
+    display: none;
+    color: #F52E2E;
+    margin-right: 450px;
+    font-size: 12px;
+    height: 9px;
+    
+}
+
+.erroCampo.mostrar {
+    display: block;
+}
+
+.verde {
+  border-color: #3CCC87;
+}
+
+.vermelho {
+  border-color: red;
+}
